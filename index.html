@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Listikus – Einkaufsliste-App für Familie &amp; WG, ohne Werbung</title>
-<meta name="description" content="Die gemeinsame Einkaufsliste für Familien und WGs: in Echtzeit für alle aktuell, per Text, Foto oder Sprache erfasst – ganz ohne Werbung. Bald für Android.">
+<meta name="description" content="Die gemeinsame Einkaufsliste für Familien und WGs: in Echtzeit für alle aktuell, per Text, Foto oder Sprache erfasst – ganz ohne Werbung. Jetzt für Android.">
 <link rel="canonical" href="https://listikus.de/">
 <meta name="theme-color" content="#1E5B44">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -15,7 +15,7 @@
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://listikus.de/">
 <meta property="og:title" content="Listikus &ndash; die clevere Einkaufsliste">
-<meta property="og:description" content="Die gemeinsame Einkaufsliste f&uuml;r Familien und WGs: in Echtzeit f&uuml;r alle aktuell, per Text, Foto oder Sprache erfasst &ndash; ganz ohne Werbung. Bald f&uuml;r Android.">
+<meta property="og:description" content="Die gemeinsame Einkaufsliste f&uuml;r Familien und WGs: in Echtzeit f&uuml;r alle aktuell, per Text, Foto oder Sprache erfasst &ndash; ganz ohne Werbung. Jetzt f&uuml;r Android.">
 <meta property="og:image" content="https://listikus.de/img/og-listikus.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -102,7 +102,7 @@
   @media(max-width:900px){.hero-cta{justify-content:center}}
   .noads{display:inline-flex; align-items:center; gap:9px; background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 15px; font-weight:600; font-size:14px; color:var(--green-dark); box-shadow:var(--shadow-sm)}
   .noads svg{width:18px; height:18px; color:var(--green)}
-  .playbadge{display:inline-flex; align-items:center; gap:11px; background:var(--green-deep); color:#fff; padding:12px 20px; border-radius:14px; box-shadow:var(--shadow-sm)}
+  .playbadge{display:inline-flex; align-items:center; gap:11px; background:var(--green-deep); color:#fff; padding:12px 20px; border-radius:14px; box-shadow:var(--shadow-sm); text-decoration:none}
   .playbadge svg{width:22px;height:22px}
   .playbadge small{display:block; font-size:11px; opacity:.78; font-weight:500; letter-spacing:.03em}
   .playbadge b{font-family:var(--disp); font-size:16px; font-weight:700; line-height:1.05}
@@ -365,6 +365,7 @@
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l4.5 4.5L19 7"/></symbol>
   <symbol id="i-basket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h16l-1.3 9.2a2 2 0 0 1-2 1.8H7.3a2 2 0 0 1-2-1.8L4 9z"/><path d="M8.5 9 12 3l3.5 6"/><path d="M9.5 13v3.2M14.5 13v3.2"/></symbol>
   <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3.5v17a1 1 0 0 0 1.5.87l14-8.5a1 1 0 0 0 0-1.74l-14-8.5A1 1 0 0 0 4 3.5z"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="M7 10l5 5 5-5"/><path d="M5 21h14"/></symbol>
 </svg>
 
 <header>
@@ -385,10 +386,10 @@
           <p class="hook">Schluss mit &bdquo;Hast Du das schon gekauft?&ldquo;</p>
           <div class="mini-feats"><div class="mf"><span class="mf-ic"><svg><use href="#i-noads"/></svg></span><div><b>Ohne Werbung</b><span>Keine Banner, kein Tracking. Nur Deine Liste.</span></div></div><div class="mf"><span class="mf-ic"><svg><use href="#i-sync"/></svg></span><div><b>Immer aktuell</b><span>Änderungen erscheinen in Echtzeit bei allen.</span></div></div><div class="mf"><span class="mf-ic"><svg><use href="#i-wand"/></svg></span><div><b>Clever erfassen</b><span>Text, Foto, Sprache &ndash; Listikus erkennt Deine Produkte.</span></div></div></div>
           <div class="hero-cta">
-            <span class="playbadge" role="text">
-              <svg><use href="#i-play"/></svg>
-              <span><small>Demnächst bei</small><b>Google Play</b></span>
-            </span>
+            <a class="playbadge" href="https://play.google.com/store/apps/details?id=de.listikus.app" target="_blank" rel="noopener">
+              <svg><use href="#i-download"/></svg>
+              <span><small>Jetzt kostenlos</small><b>Für Android laden</b></span>
+            </a>
           </div>
         </div>
 
@@ -527,7 +528,7 @@
     <div class="platforms">
       <div class="pf">
         <span class="pfic"><svg><use href="#i-phone"/></svg></span>
-        <div><b>Android zuerst</b><span>Listikus kommt bald f&uuml;r Android.</span></div>
+        <div><b>F&uuml;r Android</b><span>Listikus gibt es jetzt f&uuml;r Android.</span></div>
       </div>
       <div class="pf">
         <span class="pfic"><svg><use href="#i-clock"/></svg></span>
@@ -573,10 +574,10 @@
         </svg>
       </div>
       <div class="cta-body">
-        <h2>Schon bald<br>im Google Play Store.</h2>
-        <p>Schreibe uns und wir informieren Dich, sobald Listikus verfügbar ist.</p>
-        <p class="eta">Geplant f&uuml;r Ende 2026.</p>
-        <a class="cta-btn" href="mailto:listikus.einkaufsliste@gmail.com?subject=Bitte%20informieren%2C%20wenn%20Listikus%20verf%C3%BCgbar%20ist&body=Hallo%20Listikus-Team%2C%20bitte%20informiert%20mich%2C%20sobald%20Listikus%20im%20Google%20Play%20Store%20verf%C3%BCgbar%20ist."><svg><use href="#i-bell"/></svg> Benachrichtigt werden</a>
+        <h2>Jetzt<br>f&uuml;r Android laden.</h2>
+        <p>Installieren, Haushalt anlegen und gemeinsam loslegen &ndash; die ersten 4 Wochen kostenlos.</p>
+        <p class="eta">Verf&uuml;gbar in Deutschland und &Ouml;sterreich.</p>
+        <a class="cta-btn" href="https://play.google.com/store/apps/details?id=de.listikus.app" target="_blank" rel="noopener"><svg><use href="#i-download"/></svg> F&uuml;r Android herunterladen</a>
       </div>
     </div>
   </div>
