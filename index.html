@@ -339,6 +339,24 @@
   body{min-height:100vh;display:flex;flex-direction:column}
   main{flex:1 0 auto}
   footer{margin-top:auto}
+
+  /* FAQ (seit 12/2026) */
+  .faq{padding:56px 0 8px; scroll-margin-top:84px}
+  .faq .head{text-align:center}
+  .faq .eyebrow{margin-bottom:16px}
+  .faq h2{font-size:clamp(28px,4.4vw,38px)}
+  .faq-list{max-width:790px; margin:30px auto 0; display:flex; flex-direction:column; gap:12px}
+  .faq details{background:#fff; border:1.5px solid var(--green); border-radius:20px; padding:18px 20px}
+  .faq summary{list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:16px; font-family:var(--disp); font-weight:700; font-size:19px; line-height:1.3; color:var(--ink)}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary:focus-visible{outline:2px solid var(--green); outline-offset:6px; border-radius:8px}
+  .faq .pm{position:relative; flex:none; width:34px; height:34px; border-radius:11px; background:var(--mint)}
+  .faq .pm::before,.faq .pm::after{content:""; position:absolute; left:50%; top:50%; width:14px; height:2.4px; margin:-1.2px 0 0 -7px; border-radius:2px; background:var(--green); transition:transform .2s ease, opacity .2s ease}
+  .faq .pm::after{transform:rotate(90deg)}
+  .faq details[open] .pm::after{transform:rotate(0deg); opacity:0}
+  .faq .ans{color:var(--muted); font-size:17px; margin:12px 0 0}
+  .faq .ans a{color:var(--green-dark)}
+  @media(max-width:640px){.faq details{padding:16px} .faq summary{font-size:17.5px}}
 </style>
 </head>
 <body>
@@ -538,6 +556,58 @@
     </div>
 
     <p class="pnote">Alle Preise inkl.&nbsp;MwSt. Ma&szlig;geblich ist der Preis, der Dir vor dem Kauf bei Google Play angezeigt wird.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+  <div class="wrap">
+    <div class="head">
+      <span class="eyebrow">FAQ</span>
+      <h2>Häufige Fragen</h2>
+    </div>
+    <div class="faq-list">
+      <details name="faq">
+        <summary>Kann ich die Einkaufsliste mit meinem Partner oder meiner Familie teilen?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Ja, dafür ist Listikus gemacht. Du lädst die anderen per Link in Deinen Haushalt ein, zum Beispiel über WhatsApp. Wer sich damit anmeldet, sieht sofort dieselben Listen. Gemeinsam nutzen geht in der Testphase und mit Abo, je nach Abo mit bis zu 3 oder 6 Personen.</p>
+      </details>
+      <details name="faq">
+        <summary>Ist Listikus wirklich ohne Werbung?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Ja. Es gibt keine Werbung, kein Tracking und keinen Verkauf von Daten. Listikus finanziert sich allein über das Abo.</p>
+      </details>
+      <details name="faq">
+        <summary>Was kostet Listikus?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Jeder neue Haushalt kann Listikus 4&nbsp;Wochen kostenlos testen, ohne Zahlungsdaten. Die Testphase endet von selbst. Danach gibt es zwei Abos, die Preise stehen oben unter <a href="#preise">Preise</a>. Ein Abo gilt für den ganzen Haushalt: Nur einer zahlt, alle anderen sind kostenlos dabei. Ohne Abo bleibt Listikus für eine Person mit einer Liste kostenlos, dann aber ohne Foto-, Sprach- und Textimport.</p>
+      </details>
+      <details name="faq">
+        <summary>Gibt es Listikus auch für das iPhone?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Derzeit gibt es Listikus nur für Android, in Deutschland und Österreich. Alle im Haushalt brauchen also ein Android-Gerät. Eine iPhone-Version ist für später geplant.</p>
+      </details>
+      <details name="faq">
+        <summary>Kann ich einen Einkaufszettel abfotografieren oder einsprechen?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Ja. Du fotografierst Deinen Zettel, sprichst die Liste ein oder fügst einen Text ein. Listikus erkennt daraus die Produkte samt Menge und Einheit, und Du prüfst alles in einer Vorschau, bevor es auf die Liste kommt. Das geht auch direkt aus anderen Apps über „Teilen“. Die Erkennung ist in der Testphase und im Abo enthalten und läuft nur mit Deiner Zustimmung.</p>
+      </details>
+      <details name="faq">
+        <summary>Kann ich mehrere Listen anlegen, etwa für besondere Anlässe?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Ja. Neben dem Wocheneinkauf legst Du einfach weitere Listen an, zum Beispiel für die Drogerie, die Feiertage, eine Party oder den Urlaub. Alle im Haushalt sehen sie und können mit eintragen. Mehrere Listen gibt es in der Testphase und im Abo: bis zu 6 im Kleinen Haushalt, bis zu 10 im Großen Haushalt.</p>
+      </details>
+      <details name="faq">
+        <summary>Funktioniert Listikus auch ohne Internet?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Ja, im Supermarkt ohne Empfang kannst Du Deine Listen weiter ansehen, Produkte abhaken und neue eintragen. Sobald Du wieder Netz hast, gleicht Listikus alles automatisch ab, und die anderen im Haushalt sehen Deine Änderungen. Nur der Foto-, Sprach- und Textimport, neue Listen und Einladungen brauchen eine Internetverbindung.</p>
+      </details>
+      <details name="faq">
+        <summary>Wo werden meine Daten gespeichert?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Die Listen Deines Haushalts liegen auf Servern in Frankfurt und sind nur für die Mitglieder Deines Haushalts sichtbar. Nutzt Du den Foto-, Sprach- oder Textimport, gehen diese Eingaben nur zur Erkennung an einen KI-Dienst von Google in der EU. Alles Weitere steht in der <a href="datenschutz.html">Datenschutzerklärung</a>. Dein Konto kannst Du jederzeit löschen.</p>
+      </details>
+      <details name="faq">
+        <summary>Wie kündige ich das Abo?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Das Abo läuft über Google Play und wird dort gekündigt: in der Play-Store-App über Dein Profilbild → „Zahlungen &amp; Abos“ → „Abos“ → Listikus → „Abo kündigen“. In Listikus bringt Dich „Abo verwalten“ direkt dorthin. Das Abo läuft bis zum Ende des bezahlten Zeitraums. Die App zu deinstallieren oder den Haushalt zu löschen kündigt es nicht.</p>
+      </details>
+      <details name="faq">
+        <summary>Eignet sich Listikus auch für WG, Verein oder Büro?<span class="pm" aria-hidden="true"></span></summary>
+        <p class="ans">Ja. Ein „Haushalt“ ist in Listikus einfach eine Gruppe von Menschen, die gemeinsam einkaufen, ob WG, Vereinsheim oder kleines Team im Büro. Im Großen Haushalt machen bis zu 6 Personen mit, mit eigenen Listen etwa für Getränke, Kaffee oder Putzmittel.</p>
+      </details>
     </div>
   </div>
 </section>
